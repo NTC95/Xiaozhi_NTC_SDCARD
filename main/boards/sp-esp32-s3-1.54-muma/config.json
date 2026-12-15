@@ -3,7 +3,14 @@
     "builds": [
         {
             "name": "sp-esp32-s3-1.54-muma",
-            "sdkconfig_append": []
+            "sdkconfig_append": [
+                "CONFIG_USE_CUSTOM_WAKE_WORD=y",
+                "CONFIG_CUSTOM_WAKE_WORD=\"anh thang oi\"",
+                "CONFIG_CUSTOM_WAKE_WORD_DISPLAY=\"Anh Thắng ơi\"",
+                "CONFIG_CUSTOM_WAKE_WORD_THRESHOLD=20",
+                "CONFIG_SR_WN_WN9_NIHAOXIAOZHI_TTS=n",
+                "CONFIG_SD_CARD_ENABLE=y"
+            ]
         }
     ]
 }
